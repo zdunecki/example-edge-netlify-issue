@@ -1,0 +1,1 @@
+export default (a) => `I like it ${a}`;

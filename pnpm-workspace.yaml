@@ -1,0 +1,3 @@
+packages:
+  - 'packages/*'
+  - packages/package-a/examples/example-a

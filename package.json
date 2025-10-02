@@ -1,0 +1,11 @@
+{
+  "name": "example-edge-import-map-netlify-issue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+  }
+}

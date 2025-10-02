@@ -1,0 +1,7 @@
+[[edge_functions]]
+  path = "/hello"
+  function = "hello"
+
+[functions]
+  deno_import_map = "import_map.json"
+
